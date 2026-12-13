@@ -102,6 +102,7 @@ Siempre buscando nuevos desafíos para poner en práctica lo aprendido y mejorar
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gorosito-Lopez-Maria-Fidelia)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Discord](https://img.shields.io/discord/400555360089407489)
 
 **Email:** mariafideliagorositolopez@gmail.com
 
