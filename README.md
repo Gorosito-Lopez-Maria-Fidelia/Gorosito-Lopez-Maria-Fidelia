@@ -36,10 +36,11 @@ Actualmente estoy fortaleciendo mis conocimientos en Java, principios SOLID y pa
 
 **Lenguajes y bases de datos**
 
-<img src="https://skillicons.dev/icons?i=java,postgres&theme=light" />
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=sqlite&logoColor=white)
-![Wollok](https://img.shields.io/badge/Wollok-6C8EBF?style=flat)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,py,c,cpp,postgres" />
+  </a>
+</p>
 
 **Herramientas de desarrollo**
 
